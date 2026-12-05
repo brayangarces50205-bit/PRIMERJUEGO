@@ -4,9 +4,8 @@
 [ext_resource type="PackedScene" uid="uid://be82f25yd632f" path="res://Player.tscn" id="1_ig7tw"]
 [ext_resource type="PackedScene" uid="uid://b17r7t7xl63ay" path="res://mob.tscn" id="2_h2yge"]
 [ext_resource type="PackedScene" uid="uid://bp5d0fnwyw87n" path="res://hud.tscn" id="4_1bvp3"]
-
-[ext_resource type="AudioStream" path="res://art/House In a Forest Loop.ogg" id="5_music"]
-[ext_resource type="AudioStream" path="res://art/gameover.wav" id="6_death"]
+[ext_resource type="AudioStream" uid="uid://1bxog3hqqbow" path="res://art/House In a Forest Loop.ogg" id="5_music"]
+[ext_resource type="AudioStream" uid="uid://cdo2tfxk5dwyc" path="res://art/gameover.wav" id="6_death"]
 
 [sub_resource type="Curve2D" id="Curve2D_0xm2m"]
 _data = {
@@ -17,6 +16,15 @@ point_count = 4
 [node name="Main" type="Node" unique_id=965241687]
 script = ExtResource("1_0xm2m")
 mob_scene = ExtResource("2_h2yge")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=313376710]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.07058824, 1, 1, 1)
 
 [node name="Player" parent="." unique_id=297617543 instance=ExtResource("1_ig7tw")]
 position = Vector2(151, 489)
@@ -42,11 +50,12 @@ rotation = -0.0042016557
 
 [node name="HUD" parent="." unique_id=800913745 instance=ExtResource("4_1bvp3")]
 
-[node name="Music" type="AudioStreamPlayer" parent="."]
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=1342737795]
 stream = ExtResource("5_music")
 
-[node name="DeathSound" type="AudioStreamPlayer" parent="."]
+[node name="DeathSound" type="AudioStreamPlayer" parent="." unique_id=439290787]
 stream = ExtResource("6_death")
+
 
 [connection signal="hit" from="Player" to="." method="game_over"]
 [connection signal="timeout" from="mobtimer" to="." method="_on_mob_timer_timeout"]

@@ -41,7 +41,7 @@ text = "Dodge the Creeps"
 vertical_alignment = 1
 autowrap_trim_flags = 128
 
-[node name="startbutton" type="Button" parent="." unique_id=1724125628]
+[node name="startbutton" type="Button" parent="." unique_id=1724125628 groups=["mods"]]
 offset_top = 500.0
 offset_right = 200.0
 offset_bottom = 600.0
