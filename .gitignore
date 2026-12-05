@@ -1,0 +1,10 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Exportaciones locales anteriores y configuración de Vercel
+/WEB/
+/.vercel/
+.env
+.env.*
+/public/*.import
