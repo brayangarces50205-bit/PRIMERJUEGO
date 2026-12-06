@@ -9,9 +9,9 @@
 
 [sub_resource type="Curve2D" id="Curve2D_0xm2m"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 5, -1, 0, 0, 0, 0, 481, -3, 0, 0, 0, 0, 480, 718, 0, 0, 0, 0, 5, -1)
+"points": PackedVector2Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 480, 0, 0, 0, 0, 0, 480, 720, 0, 0, 0, 0, 0, 720, 0, 0, 0, 0, 0, 0)
 }
-point_count = 4
+point_count = 5
 
 [node name="Main" type="Node" unique_id=965241687]
 script = ExtResource("1_0xm2m")
@@ -45,8 +45,7 @@ position = Vector2(240, 450)
 curve = SubResource("Curve2D_0xm2m")
 
 [node name="MobSpawnLocation" type="PathFollow2D" parent="mobpath" unique_id=248518656]
-position = Vector2(5, -1)
-rotation = -0.0042016557
+cubic_interp = false
 
 [node name="HUD" parent="." unique_id=800913745 instance=ExtResource("4_1bvp3")]
 
